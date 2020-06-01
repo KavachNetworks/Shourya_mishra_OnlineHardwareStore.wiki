@@ -1,4 +1,5 @@
 **Wiki**
 
 
-##Home{https://github.com/KavachNetworks/Shourya_mishra_OnlineHardwareStore/wiki}
+[home]
+{https://github.com/KavachNetworks/Shourya_mishra_OnlineHardwareStore/wiki}
